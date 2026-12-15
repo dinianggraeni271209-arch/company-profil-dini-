@@ -218,9 +218,9 @@ $misi    = array_filter(array_map('trim', explode('. ', $profil['misi'])));
     <div class="wadah dua-kolom">
       <div class="info-kontak">
         <h2>Hubungi kami</h2>
-        <p><strong>Alamat</strong><?= e($profil['alamat']) ?></p>
-        <p><strong>Email</strong><?= e($profil['email']) ?></p>
-        <p><strong>Telepon</strong><?= e($profil['telepon']) ?></p>
+        <p><strong>Alamat</strong><?= e($profil['cimaung']) ?></p>
+        <p><strong>Email</strong><?= e($profil['dinianggraeni271209@gmail.com']) ?></p>
+        <p><strong>Telepon</strong><?= e($profil['083857159831']) ?></p>
       </div>
       <form method="post" action="#kontak">
         <?php if ($notif): ?><div class="notif" role="status"><?= e($notif) ?></div><?php endif; ?>
@@ -238,7 +238,7 @@ $misi    = array_filter(array_map('trim', explode('. ', $profil['misi'])));
 </main>
 
 <footer>
-  &copy; <?= date('Y') ?> <?= e($profil['nama_perusahaan']) ?>. Hak cipta dilindungi.
+  &copy; <?= date('Y') ?> <?= e($profil['perusahaan_dini']) ?>. Hak cipta dilindungi.
 </footer>
 
 </body>
